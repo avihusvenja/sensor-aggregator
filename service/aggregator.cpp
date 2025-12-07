@@ -3,7 +3,6 @@
 #include <vector>
 #include <iostream>
 
-// Compute average normalized temperature (expects normalize() to return 0–1)
 double compute_average_normalized_temp(int samples) {
     std::vector<double> readings;
     for (int i = 0; i < samples; ++i) {
@@ -20,7 +19,6 @@ double compute_average_normalized_temp(int samples) {
     return clamp01(avg);
 }
 
-// Alert if normalized average > 0.8 (≈32°C)
 bool check_temperature_alert(double normalized_avg) {
     return normalized_avg > 0.8;
 }
