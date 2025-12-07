@@ -1,0 +1,29 @@
+# .coderabbit.yaml - default setup for a C++ project
+
+# Files/folders to ignore (e.g., build artifacts)
+ignore:
+  - build/
+  - out/
+  - bin/
+  - *.o
+  - *.obj
+  - *.exe
+  - *.dll
+
+# Languages to focus on
+languages:
+  - cpp
+  - h
+
+# Maximum lines of code per review (optional)
+review:
+  max_lines: 500
+
+# Custom prompts to guide CodeRabbit
+prompts:
+  # Always consider the full context of the repository
+  full_context: true
+  review_instructions: |
+    You are reviewing a C++ project. Consider all files and folders in the repository to understand context. 
+    Provide detailed code feedback, point out potential bugs, style issues, and optimizations. 
+    Include explanations and suggest improvements where necessary.
