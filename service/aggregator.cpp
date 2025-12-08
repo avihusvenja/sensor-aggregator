@@ -16,7 +16,7 @@ double compute_average_normalized_temp(int samples) {
         sum += v;
 
     double avg = sum / readings.size();
-    return clamp01(avg);
+    return avg;
 }
 
 bool check_temperature_alert(double normalized_avg) {
