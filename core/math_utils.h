@@ -9,6 +9,6 @@ inline double percentage(double value, double min, double max) {
 }
 
 inline double normalize(double value, double min, double max) {
-    // Normalize to 0–1 range
-    return (value - min) / (max - min);
+    // Reuse percentage() helper for consistency
+    return percentage(value, min, max);
 }
